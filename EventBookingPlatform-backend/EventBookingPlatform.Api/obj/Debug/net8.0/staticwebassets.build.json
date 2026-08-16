@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "IgGy8KGG76zFhDgJ82hy0yOQCSMFBHizxE5vHLB2/xE=",
+  "Source": "EventBookingPlatform.Api",
+  "BasePath": "_content/EventBookingPlatform.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
